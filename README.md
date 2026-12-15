@@ -10,6 +10,7 @@ Security researcher · Advocate for decentralized, self-custodial and private sy
 
 [![Hyperliquid](https://img.shields.io/badge/Venue-Hyperliquid-0F1A1F?style=for-the-badge&labelColor=50E3C2)](https://hyperliquid.xyz)
 [![Proton](https://img.shields.io/badge/Proton-Security_Contributor-6D4AFF?style=for-the-badge&logo=proton&logoColor=white)](https://proton.me/blog/protonmail-security-contributors)
+[![PGP](https://img.shields.io/badge/PGP-8580_5E1D-1f2328?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)](#contact)
 [![Bitcoin](https://img.shields.io/badge/Bitcoin-Self--Custody-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](#principles)
 
 </div>
@@ -114,6 +115,16 @@ Contributions to open-source tooling, mostly in Rust:
 
 - Listed in the [Proton Security Contributors](https://proton.me/blog/protonmail-security-contributors) (*Nicolas Bohn*, 2026)
 - Bug bounty research on on-chain & exchange infrastructure — API, authentication and protocol integrity
+
+---
+
+## Contact
+
+- **Email:** [dev@nicolasbohn.de](mailto:dev@nicolasbohn.de) — PGP encrypted mail preferred
+- **PGP key:** [`publickey.asc`](publickey.asc) · ed25519
+- **Fingerprint:** `25CF 95F6 6498 685F 98C8  5F67 06DB D21C 8580 5E1D`
+
+For security disclosures, please encrypt with the key above.
 
 ---
 
