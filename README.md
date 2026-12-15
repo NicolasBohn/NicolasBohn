@@ -2,15 +2,14 @@
 
 <h1>Nicolas Bohn</h1>
 
-**Quantitative Trader & Researcher** — Algorithmic Trading & Market Microstructure
+**Quantitative Trader & Security Researcher**
 
-Systematic trading research on Hyperliquid perpetuals<br>
-Market microstructure · AI-driven research · Mid-frequency trading<br>
-Security researcher · Advocate for decentralized, self-custodial and private systems
+Mid-frequency trading on Hyperliquid · Market microstructure · AI/ML research<br>
+Advocate for decentralized, self-custodial and private systems
 
 [![Hyperliquid](https://img.shields.io/badge/Venue-Hyperliquid-0F1A1F?style=for-the-badge&labelColor=50E3C2)](https://hyperliquid.xyz)
 [![Proton](https://img.shields.io/badge/Proton-Security_Contributor-6D4AFF?style=for-the-badge&logo=proton&logoColor=white)](https://proton.me/blog/protonmail-security-contributors)
-[![PGP](https://img.shields.io/badge/PGP-8580_5E1D-1f2328?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)](#contact)
+[![PGP](https://img.shields.io/badge/PGP-Contact-1f2328?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)](#contact)
 [![Bitcoin](https://img.shields.io/badge/Bitcoin-Self--Custody-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](#principles)
 
 </div>
@@ -116,7 +115,6 @@ Contributions to open-source tooling, mostly in Rust:
 - Listed in the [Proton Security Contributors](https://proton.me/blog/protonmail-security-contributors) (*Nicolas Bohn*, 2026)
 - Coordinated disclosure to Proton's bug bounty program: 6 reports across SimpleLogin, Proton Bridge, Proton VPN and Proton Drive, with multiple rewarded findings including one rated high severity (CVSS 8.1)
 - Focus areas: authentication and session management, timing side channels, local credential storage, client-side cryptography
-- Bug bounty research on on-chain & exchange infrastructure — API, authentication and protocol integrity
 - Details are published only after a fix and with the vendor's approval
 
 ---
