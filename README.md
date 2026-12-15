@@ -86,6 +86,27 @@ Markets are not equally efficient everywhere, all the time. The work is about fi
 > I build for and support decentralized, permissionless and private systems —
 > Bitcoin, self-custody, self-hosted infrastructure and end-to-end encryption.
 
+What that looks like day to day:
+
+- 🔐 **Self-custody** — keys stay on hardware, not on an exchange. <kbd>OneKey</kbd>
+- 💬 **Private, decentralized communication** — federated Matrix and end-to-end encrypted messaging. <kbd>Element</kbd> <kbd>Signal</kbd>
+- 🧠 **Local-first knowledge** — notes and data that live on my devices, encrypted and synced peer-to-peer. <kbd>Anytype</kbd>
+- 🏠 **Self-hosted home** — automation that runs locally instead of in someone else's cloud. <kbd>Home Assistant</kbd>
+- 🤖 **Local AI over cloud AI** — open models running on my own GPU: prompts, data and research never leave the machine. <kbd>Ollama</kbd> <kbd>llama.cpp</kbd>
+- 🛡️ **No tracking** — privacy-first browsing with trackers, fingerprinting and ads blocked by default. <kbd>Brave</kbd>
+
+<div align="center">
+
+[![OneKey](https://img.shields.io/badge/OneKey-Self--Custody-00B812?style=flat-square)](https://onekey.so)
+[![Element](https://img.shields.io/badge/Element-Matrix-0DBD8B?style=flat-square&logo=element&logoColor=white)](https://element.io)
+[![Signal](https://img.shields.io/badge/Signal-E2EE-3A76F0?style=flat-square&logo=signal&logoColor=white)](https://signal.org)
+[![Anytype](https://img.shields.io/badge/Anytype-Local--First-000000?style=flat-square)](https://anytype.io)
+[![Home Assistant](https://img.shields.io/badge/Home_Assistant-Self--Hosted-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)](https://www.home-assistant.io)
+[![Ollama](https://img.shields.io/badge/Ollama-Local_AI-000000?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com)
+[![Brave](https://img.shields.io/badge/Brave-No_Tracking-FB542B?style=flat-square&logo=brave&logoColor=white)](https://brave.com)
+
+</div>
+
 ---
 
 ## 🔍 Security Research
