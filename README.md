@@ -114,7 +114,10 @@ Contributions to open-source tooling, mostly in Rust:
 ## Security Research
 
 - Listed in the [Proton Security Contributors](https://proton.me/blog/protonmail-security-contributors) (*Nicolas Bohn*, 2026)
+- Coordinated disclosure to Proton's bug bounty program: 6 reports across SimpleLogin, Proton Bridge, Proton VPN and Proton Drive, with multiple rewarded findings including one rated high severity (CVSS 8.1)
+- Focus areas: authentication and session management, timing side channels, local credential storage, client-side cryptography
 - Bug bounty research on on-chain & exchange infrastructure — API, authentication and protocol integrity
+- Details are published only after a fix and with the vendor's approval
 
 ---
 
