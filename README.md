@@ -15,7 +15,7 @@ Security researcher · Advocate for decentralized, self-custodial and private sy
 
 ---
 
-## 📈 Hyperliquid Research
+## Hyperliquid Research
 
 Real-time market data, microstructure analysis and AI/ML research agents, combined into one pipeline for **Hyperliquid perpetuals**, core and **HIP-3** markets.
 
@@ -66,7 +66,7 @@ Markets are not equally efficient everywhere, all the time. The work is about fi
 
 ---
 
-## 🎯 Research Philosophy
+## Research Philosophy
 
 **The objective is not to predict every market movement — it is to identify statistically defensible, economically executable edge.**
 
@@ -79,21 +79,23 @@ Markets are not equally efficient everywhere, all the time. The work is about fi
 ---
 
 <a id="principles"></a>
-## ₿ Principles
+## Principles
 
 > [!IMPORTANT]
 > **Don't trust, verify.**
 > I build for and support decentralized, permissionless and private systems —
 > Bitcoin, self-custody, self-hosted infrastructure and end-to-end encryption.
 
-What that looks like day to day:
+These principles shape the tools I rely on:
 
-- 🔐 **Self-custody** — keys stay on hardware, not on an exchange. <kbd>OneKey</kbd>
-- 💬 **Private, decentralized communication** — federated Matrix and end-to-end encrypted messaging. <kbd>Element</kbd> <kbd>Signal</kbd>
-- 🧠 **Local-first knowledge** — notes and data that live on my devices, encrypted and synced peer-to-peer. <kbd>Anytype</kbd>
-- 🏠 **Self-hosted home** — automation that runs locally instead of in someone else's cloud. <kbd>Home Assistant</kbd>
-- 🤖 **Local AI over cloud AI** — open models running on my own GPU: prompts, data and research never leave the machine. <kbd>Ollama</kbd> <kbd>llama.cpp</kbd>
-- 🛡️ **No tracking** — privacy-first browsing with trackers, fingerprinting and ads blocked by default. <kbd>Brave</kbd>
+| Principle | In practice |
+|---|---|
+| **Self-custody** | Private keys remain on dedicated hardware, never with a custodian — *OneKey* |
+| **Private communication** | Federated, end-to-end encrypted messaging without a central gatekeeper — *Element (Matrix), Signal* |
+| **Local-first data** | Knowledge and research stay on my own devices, encrypted and synchronized peer-to-peer — *Anytype* |
+| **Self-hosted infrastructure** | Automation runs on local hardware rather than third-party clouds — *Home Assistant* |
+| **Local AI** | Open-weight models run on my own GPU; prompts, data and research never leave the machine — *Ollama, llama.cpp* |
+| **Tracking resistance** | Trackers, fingerprinting and ad networks blocked by default — *Brave* |
 
 <div align="center">
 
@@ -109,16 +111,14 @@ What that looks like day to day:
 
 ---
 
-## 🔍 Security Research
+## Security Research
 
-| | |
-|---|---|
-| 🏆 | Listed in the [Proton Security Contributors](https://proton.me/blog/protonmail-security-contributors) (*Nicolas Bohn*, 2026) |
-| 🌐 | Bug bounty research on on-chain & exchange infrastructure — API, authentication and protocol integrity |
+- Listed in the [Proton Security Contributors](https://proton.me/blog/protonmail-security-contributors) (*Nicolas Bohn*, 2026)
+- Bug bounty research on on-chain & exchange infrastructure — API, authentication and protocol integrity
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | Trading & Research | Data & Infrastructure | Exploring |
 |---|---|---|
