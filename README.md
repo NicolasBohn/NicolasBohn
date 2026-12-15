@@ -1,4 +1,3 @@
-
 <div align="center">
 
 ### Quantitative Trader & Researcher — Algorithmic Trading & Market Microstructure
