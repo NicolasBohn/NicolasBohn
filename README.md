@@ -88,14 +88,12 @@ Markets are not equally efficient everywhere, all the time. The work is about fi
 
 These principles shape the tools I rely on:
 
-| Principle | In practice |
-|---|---|
-| **Self-custody** | Private keys remain on dedicated hardware, never with a custodian — *OneKey* |
-| **Private communication** | Federated, end-to-end encrypted messaging without a central gatekeeper — *Element (Matrix), Signal* |
-| **Local-first data** | Knowledge and research stay on my own devices, encrypted and synchronized peer-to-peer — *Anytype* |
-| **Self-hosted infrastructure** | Automation runs on local hardware rather than third-party clouds — *Home Assistant* |
-| **Local AI** | Open-weight models run on my own GPU; prompts, data and research never leave the machine — *Ollama, llama.cpp* |
-| **Tracking resistance** | Trackers, fingerprinting and ad networks blocked by default — *Brave* |
+- **Self-custody** — private keys remain on dedicated hardware, never with a custodian. *OneKey*
+- **Private communication** — federated, end-to-end encrypted messaging without a central gatekeeper. *Element (Matrix), Signal*
+- **Local-first data** — knowledge and research stay on my own devices, encrypted and synchronized peer-to-peer. *Anytype*
+- **Self-hosted infrastructure** — automation runs on local hardware rather than third-party clouds. *Home Assistant*
+- **Local AI** — open-weight models run on my own GPU; prompts, data and research never leave the machine. *Ollama, llama.cpp*
+- **Tracking resistance** — trackers, fingerprinting and ad networks are blocked by default. *Brave*
 
 <div align="center">
 
@@ -120,8 +118,19 @@ These principles shape the tools I rely on:
 
 ## Stack
 
-| Trading & Research | Data & Infrastructure | Exploring |
-|---|---|---|
-| <kbd>Python</kbd> <kbd>Hyperliquid SDK</kbd> <kbd>pandas</kbd> <kbd>NumPy</kbd> <kbd>scikit-learn</kbd> <kbd>pytest</kbd> <kbd>Multi-Agent Systems</kbd> | <kbd>WebSockets</kbd> <kbd>Parquet</kbd> <kbd>DuckDB</kbd> <kbd>WireGuard</kbd> <kbd>Linux</kbd> | <kbd>Rust</kbd> |
+**Research & Modeling**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**Market Data & Execution**<br>
+![Hyperliquid API](https://img.shields.io/badge/Hyperliquid_API-50E3C2?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-4A4A55?style=flat-square) ![Apache Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+
+**AI Systems**<br>
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-8B5CF6?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![llama.cpp](https://img.shields.io/badge/llama.cpp-1f2328?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+**Infrastructure**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
+
+**Exploring**<br>
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 ---
