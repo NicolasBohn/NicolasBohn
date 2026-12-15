@@ -22,6 +22,8 @@ Real-time market data, microstructure analysis and AI/ML research agents, combin
 
 Markets are not equally efficient everywhere, all the time. The work is about finding where they are not, and proving it before acting on it.
 
+Open-source building block: **[hl-recorder](https://github.com/NicolasBohn/hl-recorder)** — a robust real-time recorder for Hyperliquid market data (order book, trades, BBO, asset context) to Parquet, core and HIP-3 markets.
+
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
@@ -106,6 +108,7 @@ Contributions to open-source tooling, mostly in Rust:
 - **[craft-libs](https://github.com/storytold/craft-libs)** — shared Rust libraries. DXF binary export fix (merged), MP3 duration fix (in review).
 - **[gridcraft](https://github.com/storytold/gridcraft)** — Rust spreadsheet engine. Depreciation function fix (in review).
 - **[hass-govee_light_ble](https://github.com/harwoodspike/hass-govee_light_ble)** — Home Assistant integration for Govee Bluetooth lights. D-Bus connection leak fix (in review).
+- **[hl-recorder](https://github.com/NicolasBohn/hl-recorder)** — real-time Hyperliquid market-data recorder: reconnects, gap logging, hourly Parquet rotation.
 - **[VAMOStrategy](https://github.com/NicolasBohn/VAMOStrategy)** — Pine Script v6 strategy: volatility-adjusted momentum with ATR-based risk management.
 
 ---
