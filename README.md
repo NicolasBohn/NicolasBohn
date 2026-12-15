@@ -1,12 +1,14 @@
 <div align="center">
 
-### Quantitative Trader & Researcher — Algorithmic Trading & Market Microstructure
+<h1>Nicolas Bohn</h1>
+
+**Quantitative Trader & Researcher** — Algorithmic Trading & Market Microstructure
 
 Systematic trading research on Hyperliquid perpetuals<br>
 Market microstructure · AI-driven research · Mid-frequency trading<br>
 Security researcher · Advocate for decentralized, self-custodial and private systems
 
-[![Hyperliquid](https://img.shields.io/badge/Venue-Hyperliquid-50E3C2?style=for-the-badge&logoColor=white)](https://hyperliquid.xyz)
+[![Hyperliquid](https://img.shields.io/badge/Venue-Hyperliquid-0F1A1F?style=for-the-badge&labelColor=50E3C2)](https://hyperliquid.xyz)
 [![Proton](https://img.shields.io/badge/Proton-Security_Contributor-6D4AFF?style=for-the-badge&logo=proton&logoColor=white)](https://proton.me/blog/protonmail-security-contributors)
 [![Bitcoin](https://img.shields.io/badge/Bitcoin-Self--Custody-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](#principles)
 
@@ -94,17 +96,17 @@ These principles shape the tools I rely on:
 - **Local AI** — open-weight models run on my own GPU; prompts, data and research never leave the machine. *Ollama, llama.cpp*
 - **Tracking resistance** — trackers, fingerprinting and ad networks are blocked by default. *Brave*
 
-<div align="center">
+---
 
-[![OneKey](https://img.shields.io/badge/OneKey-Self--Custody-00B812?style=flat-square)](https://onekey.so)
-[![Element](https://img.shields.io/badge/Element-Matrix-0DBD8B?style=flat-square&logo=element&logoColor=white)](https://element.io)
-[![Signal](https://img.shields.io/badge/Signal-E2EE-3A76F0?style=flat-square&logo=signal&logoColor=white)](https://signal.org)
-[![Anytype](https://img.shields.io/badge/Anytype-Local--First-000000?style=flat-square)](https://anytype.io)
-[![Home Assistant](https://img.shields.io/badge/Home_Assistant-Self--Hosted-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)](https://www.home-assistant.io)
-[![Ollama](https://img.shields.io/badge/Ollama-Local_AI-000000?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com)
-[![Brave](https://img.shields.io/badge/Brave-No_Tracking-FB542B?style=flat-square&logo=brave&logoColor=white)](https://brave.com)
+## Open Source
 
-</div>
+Contributions to open-source tooling, mostly in Rust:
+
+- **[craft-anything](https://github.com/storytold/craft-anything)** — software analysis toolkit. 9 merged pull requests: source-map parsing, code-signature checks, asset extraction, startup configuration.
+- **[craft-libs](https://github.com/storytold/craft-libs)** — shared Rust libraries. DXF binary export fix (merged), MP3 duration fix (in review).
+- **[gridcraft](https://github.com/storytold/gridcraft)** — Rust spreadsheet engine. Depreciation function fix (in review).
+- **[hass-govee_light_ble](https://github.com/harwoodspike/hass-govee_light_ble)** — Home Assistant integration for Govee Bluetooth lights. D-Bus connection leak fix (in review).
+- **[VAMOStrategy](https://github.com/NicolasBohn/VAMOStrategy)** — Pine Script v6 strategy: volatility-adjusted momentum with ATR-based risk management.
 
 ---
 
@@ -117,8 +119,11 @@ These principles shape the tools I rely on:
 
 ## Stack
 
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white)
+
 **Research & Modeling**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 **Market Data & Execution**<br>
 ![Hyperliquid API](https://img.shields.io/badge/Hyperliquid_API-50E3C2?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-4A4A55?style=flat-square) ![Apache Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
@@ -128,8 +133,5 @@ These principles shape the tools I rely on:
 
 **Infrastructure**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-
-**Exploring**<br>
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 ---
