@@ -50,6 +50,6 @@
 <rect x="40" y="620" width="340" height="60" rx="16" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="40" y="634" width="3" height="32" rx="1.5" fill="url(#g)"/>
 <text x="58" y="646" font-size="15" font-weight="600" fill="#1f2328">Execution</text>
-<text x="58" y="665" font-size="11.5" fill="#656d76">Hyperliquid · risk-managed</text>
+<text x="58" y="665" font-size="11.5" fill="#656d76">DEX perps · risk-managed</text>
 <text x="366" y="646" font-size="11" font-weight="600" text-anchor="end" fill="url(#g)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">07</text>
 </svg>
