@@ -21,13 +21,13 @@ Real-time market data, microstructure analysis and AI/ML research agents, combin
 
 Markets are not equally efficient everywhere, all the time. The work is about finding where they are not, and proving it before acting on it.
 
-Open-source building block: **[hl-recorder](https://github.com/NicolasBohn/hl-recorder)** — a robust real-time recorder for Hyperliquid market data (order book, trades, BBO, asset context) to Parquet, core and HIP-3 markets.
-
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
   <img src="assets/pipeline-light.svg" alt="Research pipeline: market data, microstructure and AI/ML agents, signal fusion, validation, forward paper trading, execution" width="420">
 </picture>
+<br>
+<sub>Strongly simplified overview</sub>
 </div>
 
 **Data:** 300+ GB compressed (Parquet and gzip) · 375 days of L2 order books · 430+ days of wallet fills · self-recorded real-time streams since August 2026
@@ -45,19 +45,14 @@ Open-source building block: **[hl-recorder](https://github.com/NicolasBohn/hl-re
 - **[hass-govee_light_ble](https://github.com/harwoodspike/hass-govee_light_ble)** — Home Assistant integration for Govee Bluetooth lights. D-Bus connection leak fix (in review).
 - **[VAMOStrategy](https://github.com/NicolasBohn/VAMOStrategy)** — Pine Script v6 strategy: volatility-adjusted momentum with ATR-based risk management.
 
-## Research Philosophy
-
-- **Evidence over intuition:** Hypotheses are fixed before the data is read and must survive out-of-sample testing.
-- **Net edge over accuracy:** Predictive performance matters only after fees, spread, slippage and funding.
-- **Forward over backtest:** Real-time paper trading is the final judge before capital.
-
 <a id="principles"></a>
 ## Principles
 
-**Don't trust, verify.**
+**Don't trust, verify.** In research as well as in the tools I use.
 
-- **Self-custody** — long-term holdings are secured by keys on dedicated hardware, never with a custodian. *OneKey*
-- **Private communication** — end-to-end encrypted messaging without a central gatekeeper where possible. *Element (Matrix), Signal*
+- **Evidence over intuition** — hypotheses are fixed before the data is read and must survive out-of-sample testing and real-time paper trading before any capital is used.
+- **Net edge over accuracy** — predictive performance matters only after fees, spread, slippage and funding.
+- **Self-custody and privacy** — long-term holdings are secured by keys on dedicated hardware, and communication is end-to-end encrypted where possible. *OneKey, Element (Matrix), Signal*
 - **Local-first and self-hosted** — knowledge stays on my own devices, and automation runs on local hardware. *Anytype, Home Assistant*
 
 ## Contact
