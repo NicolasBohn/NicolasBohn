@@ -60,10 +60,6 @@ Open-source building block: **[hl-recorder](https://github.com/NicolasBohn/hl-re
 - **Private communication** — end-to-end encrypted messaging without a central gatekeeper where possible. *Element (Matrix), Signal*
 - **Local-first and self-hosted** — knowledge stays on my own devices, and automation runs on local hardware. *Anytype, Home Assistant*
 
-## Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Apache Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
 ## Contact
 
 - **Email:** [dev@nicolasbohn.de](mailto:dev@nicolasbohn.de) — PGP encrypted mail preferred
